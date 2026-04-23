@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn {
+    background-color: #d5a400;
+    color: #ffffff;
+    border-style: none;
+    border-radius: 5px;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:hover {
+    opacity: 0.7;
+    transition: opacity 0.5s; 
+}
+
+.banner-btn {
+    font-size: 23px;
+    width: 250px;
+}
+
+.card-btn {
+    font-size: 17px;
+}
+
+/* ------------------------------------------------------------------------------- */
+
+.header {
+    background-image: url(../img/img_1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%; /* 이미지는 위드 혹은 하이츠 꼭 지정해주기! */
+
+    padding: 100px 40px;
+    color: #ffffffea;
+    font-weight: 700;
+
+    display: flex;  /* 중앙정렬은 부모요소에서 flex! */
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-left {
+    width: 100%; /* 부모요소에 꽉 차게, 딱 맞게 설정 */
+}
+
+.banner-tittle {
+    font-size: 55px;
+}
+
+.banner-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.banner-text {
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+    }
+}
+
+/* --------------------------------------------------------------------------------- */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 50px;
+}
+
+.card {
+    border: #e2e2e2 solid 1px;  /* 색상 설정할때 색상코드 잘 확인하기! */
+    border-radius: 10px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card-img {
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    padding-top: 70%;
+    width: 100%;
+
+    position: relative;  /*겹쳐보이게 배치하기 위해, html구조룰 부모자식 관계로 바꾸기*/
+}
+
+.card-tittle {
+    background-color: #000000ab;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 15px;
+
+    position: absolute;
+    bottom: -5px;
+    right: 0;
+    left: 0;
+}
+
+.card-text {
+    font-weight: 700;
+}
+
+/* -------------------------------------------------------------------------------- */
+.footer {
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: sticky;
+    bottom: 0;
+}
